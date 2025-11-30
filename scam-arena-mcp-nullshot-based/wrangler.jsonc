@@ -1,0 +1,28 @@
+{
+    "name": "scam-arena-mcp",
+    "main": "src/index.ts",
+    "compatibility_date": "2025-02-11",
+    "compatibility_flags": [
+        "nodejs_compat"
+    ],
+    "durable_objects": {
+        "bindings": [
+            {
+                "name": "SCAM_ARENA_MCP_SERVER",
+                "class_name": "ScamArenaMCP"
+            }
+        ]
+    },
+    "migrations": [
+        {
+            "tag": "v1",
+            "new_sqlite_classes": [
+                "ScamArenaMCP"
+            ]
+        }
+    ],
+    "observability": {
+        "enabled": true,
+        "head_sampling_rate": 1
+    }
+}
